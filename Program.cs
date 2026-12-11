@@ -1,3 +1,6 @@
 using LineUniq;
+using System.Text;
 
-LineDeduplicator.Process(Console.In, Console.Out);
+Console.InputEncoding = new UTF8Encoding(false, true);
+Console.OutputEncoding = new UTF8Encoding(false);
+return CommandLine.Run(args, Console.In, Console.Out, Console.Error);
